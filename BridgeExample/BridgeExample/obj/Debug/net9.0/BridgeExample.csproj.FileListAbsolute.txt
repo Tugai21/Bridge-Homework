@@ -1,0 +1,14 @@
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\bin\Debug\net9.0\BridgeExample.exe
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\bin\Debug\net9.0\BridgeExample.deps.json
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\bin\Debug\net9.0\BridgeExample.runtimeconfig.json
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\bin\Debug\net9.0\BridgeExample.dll
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\bin\Debug\net9.0\BridgeExample.pdb
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\obj\Debug\net9.0\BridgeExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\obj\Debug\net9.0\BridgeExample.AssemblyInfoInputs.cache
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\obj\Debug\net9.0\BridgeExample.AssemblyInfo.cs
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\obj\Debug\net9.0\BridgeExample.csproj.CoreCompileInputs.cache
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\obj\Debug\net9.0\BridgeExample.dll
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\obj\Debug\net9.0\refint\BridgeExample.dll
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\obj\Debug\net9.0\BridgeExample.pdb
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\obj\Debug\net9.0\BridgeExample.genruntimeconfig.cache
+D:\Упражнения\Шаблони\BridgeExample\BridgeExample\obj\Debug\net9.0\ref\BridgeExample.dll

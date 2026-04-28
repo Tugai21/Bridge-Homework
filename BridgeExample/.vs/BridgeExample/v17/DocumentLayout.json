@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\bridgeexample\\bridgeexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|solutionrelative:bridgeexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\bridgeexample\\bridgeexample\\weapons\\bow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|solutionrelative:bridgeexample\\weapons\\bow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\bridgeexample\\bridgeexample\\weapons\\sword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|solutionrelative:bridgeexample\\weapons\\sword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\bridgeexample\\bridgeexample\\weapons\\weaponbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|solutionrelative:bridgeexample\\weapons\\weaponbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\bridgeexample\\bridgeexample\\enchantments\\fireenchantment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|solutionrelative:bridgeexample\\enchantments\\fireenchantment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\bridgeexample\\bridgeexample\\enchantments\\iceenchantment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|solutionrelative:bridgeexample\\enchantments\\iceenchantment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|d:\\\u0443\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0448\u0430\u0431\u043B\u043E\u043D\u0438\\bridgeexample\\bridgeexample\\enchantments\\ienchantment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0408B307-B493-4E8A-855E-988EA293DEF3}|BridgeExample\\BridgeExample.csproj|solutionrelative:bridgeexample\\enchantments\\ienchantment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bow.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Weapons\\Bow.cs",
+              "RelativeDocumentMoniker": "BridgeExample\\Weapons\\Bow.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Weapons\\Bow.cs",
+              "RelativeToolTip": "BridgeExample\\Weapons\\Bow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T11:47:45.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sword.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Weapons\\Sword.cs",
+              "RelativeDocumentMoniker": "BridgeExample\\Weapons\\Sword.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Weapons\\Sword.cs",
+              "RelativeToolTip": "BridgeExample\\Weapons\\Sword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T11:47:30.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeaponBase.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Weapons\\WeaponBase.cs",
+              "RelativeDocumentMoniker": "BridgeExample\\Weapons\\WeaponBase.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Weapons\\WeaponBase.cs",
+              "RelativeToolTip": "BridgeExample\\Weapons\\WeaponBase.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T11:46:50.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IceEnchantment.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Enchantments\\IceEnchantment.cs",
+              "RelativeDocumentMoniker": "BridgeExample\\Enchantments\\IceEnchantment.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Enchantments\\IceEnchantment.cs",
+              "RelativeToolTip": "BridgeExample\\Enchantments\\IceEnchantment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T11:40:29.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FireEnchantment.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Enchantments\\FireEnchantment.cs",
+              "RelativeDocumentMoniker": "BridgeExample\\Enchantments\\FireEnchantment.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Enchantments\\FireEnchantment.cs",
+              "RelativeToolTip": "BridgeExample\\Enchantments\\FireEnchantment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T11:40:02.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEnchantment.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Enchantments\\IEnchantment.cs",
+              "RelativeDocumentMoniker": "BridgeExample\\Enchantments\\IEnchantment.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Enchantments\\IEnchantment.cs",
+              "RelativeToolTip": "BridgeExample\\Enchantments\\IEnchantment.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T11:39:01.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Program.cs",
+              "RelativeDocumentMoniker": "BridgeExample\\Program.cs",
+              "ToolTip": "D:\\\u0423\u043F\u0440\u0430\u0436\u043D\u0435\u043D\u0438\u044F\\\u0428\u0430\u0431\u043B\u043E\u043D\u0438\\BridgeExample\\BridgeExample\\Program.cs*",
+              "RelativeToolTip": "BridgeExample\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T11:38:17.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
